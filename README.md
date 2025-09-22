@@ -1,16 +1,21 @@
-## Hi there 👋
+# Halo 👋, Saya Hafizhna Erniasari
+Hallo, perkenalkan saya Hafizhna Erniasari, saya adalah mahasiswa Geofisika Universitas Gadjah Mada angkatan 2024. 
 
-<!--
-**hafizhnaerniasari/hafizhnaerniasari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👨‍💻 Tentang Saya
+- Nama lengkap  : Hafizhna Erniasari
+- Tempat asal   : Temanggung, Jawa Tengah
+- Pendidikan    : Mahasiswa Geofisika Universitas Gadjah Mada
 
-Here are some ideas to get you started:
+# 🛠️ Skill & Tools
+- Bahasa pemrograman (Python, C++, dll.)
+- Software / tools yang sering digunakan (VS Code, GitHub, Anaconda, dll.)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 📌 Pengalaman / Aktivitas
+- Organisasi 
+  1. Himpunan Mahasiswa Geofisika
+  2. Scientie Music Community
+- Kepanitiaan
+  1. Pionir Pascal 2025
+  2. Dekan Cup 2025
+
+
